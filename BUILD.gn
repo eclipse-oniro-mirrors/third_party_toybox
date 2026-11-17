@@ -133,9 +133,11 @@ if (defined(ohos_lite)) {
       "toys/other/which.c",
       "toys/other/xxd.c",
       "toys/other/yes.c",
+      "toys/pending/arp.c",
       "toys/pending/bootchartd.c",
       "toys/pending/diff.c",
       "toys/pending/getty.c",
+      "toys/pending/ip.c",
       "toys/pending/lsof.c",
       "toys/pending/mdev.c",
       "toys/pending/more.c",
@@ -254,6 +256,7 @@ if (defined(ohos_lite)) {
   }
 
   cmd_long_path = [
+    "bin/cat",
     "bin/chmod",
     "bin/chown",
     "bin/chroot",
@@ -451,6 +454,8 @@ if (defined(ohos_lite)) {
     "bin/mdev",
     "bin/telnetd",
     "bin/route",
+    "bin/ip",
+    "bin/arp",
   ]
 
   foreach(path, cmd_long_path) {
