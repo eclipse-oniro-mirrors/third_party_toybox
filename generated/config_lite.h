@@ -209,8 +209,8 @@
 #define USE_WHO(...) __VA_ARGS__
 #define CFG_XARGS 1
 #define USE_XARGS(...) __VA_ARGS__
-#define CFG_ARP 0
-#define USE_ARP(...)
+#define CFG_ARP 1
+#define USE_ARP(...) __VA_ARGS__
 #define CFG_ARPING 0
 #define USE_ARPING(...)
 #define CFG_BC 0
@@ -268,8 +268,8 @@
 #define USE_HOST(...)
 #define CFG_INIT 0
 #define USE_INIT(...)
-#define CFG_IP 0
-#define USE_IP(...)
+#define CFG_IP 1
+#define USE_IP(...) __VA_ARGS__
 #define CFG_IPCRM 0
 #define USE_IPCRM(...)
 #define CFG_IPCS 0
