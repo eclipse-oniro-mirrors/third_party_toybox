@@ -27,6 +27,16 @@ config IP
 */
 #define FOR_ip
 #include "toys.h"
+
+/*
+ * OHOS lite musl sysroot: kernel UAPI headers (linux/socket.h,
+ * linux/sysinfo.h) redeclare structs that musl libc headers already
+ * define. Rename the kernel UAPI versions while pulling in the
+ * netlink headers to avoid redefinition errors.
+ */
+#define sockaddr_storage ohos_kernel_sockaddr_storage
+#define sysinfo ohos_kernel_sysinfo
+
 #include <linux/netlink.h>
 #include <linux/rtnetlink.h>
 #include <linux/if_ether.h>
